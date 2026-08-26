@@ -8,6 +8,8 @@ Esse repositório serve de exemplo para a entrega de atividades da matéria de I
 
 [![Simular no Tinkercad](https://img.shields.io/badge/Simular%20no-Tinkercad-orange?style=for-the-badge\&logo=autodesk)](https://www.tinkercad.com/)
 
+https://www.tinkercad.com/things/jYdzS9pUg30-copy-of-teste?sharecode=q_gbCQ0OAYNxy6L4zPIUvgwQNIunM4Si5DCvP0OCqeo
+
 ## Enunciado: Controle de dois LEDs
 
 O projeto utiliza um botão para controlar dois LEDs. A cada clique, o Arduino altera o estado dos LEDs, seguindo uma sequência.
